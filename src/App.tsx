@@ -1,7 +1,19 @@
+import About from './components/About'
+import Contact from './components/Contact'
+import Experience from './components/Experience'
+import Hero from './components/Hero'
+import Projects from './components/Projects'
+
 export default function App() {
   return (
-    <h1 className="p-10 font-display text-6xl font-bold text-ice italic">
-      Eric Shi
-    </h1>
+    <>
+      <Hero />
+      <main>
+        <Projects />
+        <Experience />
+        <About />
+      </main>
+      <Contact />
+    </>
   )
 }
