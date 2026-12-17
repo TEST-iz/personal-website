@@ -1,0 +1,45 @@
+@import 'tailwindcss';
+
+/* Each --color-x becomes bg-x, text-x, border-x and so on. */
+@theme {
+  --color-night: #050b1f;
+  --color-panel: #0b1738;
+  --color-line: #1c2f60;
+  --color-cobalt: #1e5bff;
+  --color-navy: #0f2c86;
+  --color-ice: #4fe0ff;
+  --color-ink: #eaf4ff;
+  --color-mute: #9db4d4;
+
+  --font-display: 'Saira', 'Barlow', sans-serif;
+  --font-sans: 'Barlow', system-ui, sans-serif;
+
+  --animate-blink: blink 1s steps(1) infinite;
+  @keyframes blink {
+    50% {
+      opacity: 0;
+    }
+  }
+}
+
+/* Slanted edges for buttons and screenshots. */
+@utility slant-button {
+  clip-path: polygon(12px 0, 100% 0, calc(100% - 12px) 100%, 0 100%);
+}
+@utility slant-image {
+  clip-path: polygon(5% 0, 100% 0, 95% 100%, 0 100%);
+}
+
+@layer base {
+  html {
+    @apply scroll-pt-6 motion-safe:scroll-smooth;
+    color-scheme: dark;
+  }
+  body {
+    @apply overflow-x-clip bg-night font-sans text-[17px] leading-relaxed text-ink;
+  }
+  a:focus-visible,
+  canvas:focus-visible {
+    @apply outline-3 outline-offset-4 outline-ice;
+  }
+}
