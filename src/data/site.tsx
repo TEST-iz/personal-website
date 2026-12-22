@@ -29,9 +29,9 @@ export interface Job {
 export const profile = {
   firstName: 'Eric',
   lastName: 'Shi',
-  tagline: "I build backends, and sometimes the machines they'd run on.",
+  tagline: "I build backends, not well, but trying",
   intro:
-    'Computer science and math at the University of Maryland, class of 2029. Interning at Collins Aerospace in summer 2027.',
+    'Computer science and math at the University of Maryland. Class of 2029. Interning at Collins Aerospace in summer 2027.',
   email: 'shieric984@gmail.com',
   resume: '/ES_resume.pdf', // served from public/resume.pdf
   links: [
@@ -122,6 +122,16 @@ export const jobs: Job[] = [
       'Across 900 test cases and four ambiguity tiers, accuracy fell from 100% to 8%. Legal reasoning held up best, at 45%.',
     ],
   },
+  {
+    dates: 'May 2025 to Jul 2025',
+    title: 'Research intern',
+    org: 'University of Maryland',
+    points: [
+      'Simulated Nim and 1,000+ impartial game variants in Python, computing Grundy values with the mex rule to classify winning and losing positions.',
+      'Found and documented periodic patterns in Grundy sequences across variants, and presented the findings in a formal research report.',
+    ],
+  },
+  
 ]
 
 export const about = [
