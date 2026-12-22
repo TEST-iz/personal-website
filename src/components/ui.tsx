@@ -4,7 +4,7 @@ export function SlantButton({ href, children }: { href: string; children: ReactN
   return (
     <a
       href={href}
-      className="slant-button inline-flex min-h-11.5 items-center bg-ice px-6.5 font-semibold text-night hover:bg-white focus-visible:bg-white"
+      className="slant-button inline-flex min-h-11.5 items-center bg-ice px-6.5 font-semibold text-night hover:bg-navy focus-visible:bg-navy"
     >
       {children}
     </a>
@@ -15,7 +15,7 @@ export function TextLink({ href, children }: { href: string; children: ReactNode
   return (
     <a
       href={href}
-      className="inline-flex min-h-11 items-center font-medium text-ice underline underline-offset-4 hover:text-white"
+      className="inline-flex min-h-11 items-center font-medium text-ice underline underline-offset-4 hover:text-navy"
     >
       {children}
     </a>
