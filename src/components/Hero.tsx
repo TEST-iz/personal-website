@@ -2,6 +2,7 @@ import { profile } from '../data/site'
 import { useTypedText } from '../hooks/useTypedText'
 import Pong from './Pong'
 import { LinkRow, SlantButton, TextLink } from './ui'
+import ThemeToggle from './ThemeToggle'
 
 const sections = ['Projects', 'Experience', 'About', 'Contact']
 
@@ -53,6 +54,7 @@ export default function Hero() {
             {name}
           </a>
         ))}
+        <ThemeToggle />
       </nav>
       <div className="relative m-auto grid w-full max-w-310 flex-1 content-center items-center gap-10 min-[821px]:grid-cols-[minmax(0,1fr)_minmax(0,1.02fr)]">
         <div>

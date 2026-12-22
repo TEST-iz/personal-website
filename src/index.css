@@ -2,14 +2,15 @@
 
 /* Each --color-x becomes bg-x, text-x, border-x and so on. */
 @theme {
-  --color-night: #ffffff;   /* page background */
-  --color-panel: #eef4ff;   /* projects band */
-  --color-line: #d3def5;
+  --color-night: #050b1f;
+  --color-panel: #0b1738;
+  --color-line: #1c2f60;
   --color-cobalt: #1e5bff;
   --color-navy: #0f2c86;
-  --color-ice: #1e4fd8;     /* links and buttons, now dark enough to read */
-  --color-ink: #0a1433;     /* text */
-  --color-mute: #4a5d80;
+  --color-ice: #4fe0ff;
+  --color-ink: #eaf4ff;
+  --color-mute: #9db4d4;
+  --color-hover: #ffffff;
 
   --font-display: 'Saira', 'Barlow', sans-serif;
   --font-sans: 'Barlow', system-ui, sans-serif;
@@ -33,7 +34,27 @@
 @layer base {
   html {
     @apply scroll-pt-6 motion-safe:scroll-smooth;
+    color-scheme: dark;
+  }
+  /* Light mode: same layout, these colors swapped in. */
+  html.light {
+    --color-night: #ffffff;
+    --color-panel: #eef4ff;
+    --color-line: #d3def5;
+    --color-ice: #1e4fd8;
+    --color-ink: #0a1433;
+    --color-mute: #4a5d80;
+    --color-hover: #0f2c86;
     color-scheme: light;
+  }
+    /* Added for a moment while the theme switches, so colors fade instead of snapping. */
+  html.theme-fade,
+  html.theme-fade * {
+    transition:
+      background-color 300ms ease,
+      color 300ms ease,
+      border-color 300ms ease,
+      outline-color 300ms ease;
   }
   body {
     @apply overflow-x-clip bg-night font-sans text-[17px] leading-relaxed text-ink;
