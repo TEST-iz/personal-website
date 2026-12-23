@@ -6,7 +6,7 @@ const FADE_MS = 300
 let fadeTimer: number | undefined
 
 const currentTheme = (): Theme =>
-  document.documentElement.classList.contains('light') ? 'light' : 'dark'
+  document.documentElement.classList.contains('dark') ? 'dark' : 'light'
 
 export default function ThemeToggle() {
   const [theme, setTheme] = useState<Theme>(currentTheme)
@@ -19,7 +19,7 @@ export default function ThemeToggle() {
       window.clearTimeout(fadeTimer)
       fadeTimer = window.setTimeout(() => root.classList.remove('theme-fade'), FADE_MS)
     }
-    root.classList.toggle('light', next === 'light')
+    root.classList.toggle('dark', next === 'dark')
     try {
       localStorage.setItem('theme', next)
     } catch {
