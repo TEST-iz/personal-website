@@ -13,11 +13,12 @@
     <script>
       // Pick the theme before the page draws, so it doesn't flash.
       try {
-        const saved = localStorage.getItem('theme')
-        const light = saved ? saved === 'light' : matchMedia('(prefers-color-scheme: light)').matches
-        if (light) document.documentElement.classList.add('light')
+        // Only apply dark mode if the user explicitly clicked the toggle to save 'dark'
+        if (localStorage.getItem('theme') === 'dark') {
+          document.documentElement.classList.add('dark');
+        }
       } catch {
-        // Storage blocked: stay dark.
+        // Storage blocked: stay light.
       }
     </script>
   </head>
